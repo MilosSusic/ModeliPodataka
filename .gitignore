@@ -1,0 +1,46 @@
+﻿# Build rezultati
+bin/
+obj/
+out/
+
+# Visual Studio fajlovi
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet paketi
+*.nupkg
+packages/
+.nuget/
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Test rezultati
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logovi i baze
+*.log
+*.sqlite
+*.db
+
+# Environment / tajne
+.env
+.env.local
+appsettings.Development.json   # ako sadrži tajne
+
+# OS fajlovi
+.DS_Store
+Thumbs.db
+
+# Rider (JetBrains)
+.idea/
+
+# Docker
+docker-compose.override.yml

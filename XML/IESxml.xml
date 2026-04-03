@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF 
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#">
+
+    <!-- EquipmentContainers -->
+    <cim:EquipmentContainer rdf:ID="D1">
+        <cim:IdentifiedObject.aliasName>D1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>D1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>D1</cim:IdentifiedObject.name>
+    </cim:EquipmentContainer>
+
+    <cim:EquipmentContainer rdf:ID="D2">
+        <cim:IdentifiedObject.aliasName>D2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>D2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>D2</cim:IdentifiedObject.name>
+    </cim:EquipmentContainer>
+   
+    <cim:EquipmentContainer rdf:ID="D3">
+        <cim:IdentifiedObject.aliasName>D3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>D3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>D3</cim:IdentifiedObject.name>
+    </cim:EquipmentContainer>
+    <!-- TopologicalNodes -->
+    <cim:TopologicalNode rdf:ID="E1">
+        <cim:IdentifiedObject.aliasName>E1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>E1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>E1</cim:IdentifiedObject.name>
+    </cim:TopologicalNode>
+
+    <cim:TopologicalNode rdf:ID="E2">
+        <cim:IdentifiedObject.aliasName>E2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>E2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>E2</cim:IdentifiedObject.name>
+    </cim:TopologicalNode>
+    
+     <cim:TopologicalNode rdf:ID="E3">
+        <cim:IdentifiedObject.aliasName>E3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>E3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>E3</cim:IdentifiedObject.name>
+    </cim:TopologicalNode>
+    <!-- Switches -->
+    <cim:Switch rdf:ID="F1">
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>23.4</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>false</cim:Switch.retained>
+        <cim:Switch.switchOnCount>5</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2022-02-08</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>false</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="D1"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>F1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>F1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>F1</cim:IdentifiedObject.name>
+    </cim:Switch>
+
+    <cim:Switch rdf:ID="F2">
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>21.2</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>true</cim:Switch.retained>
+        <cim:Switch.switchOnCount>6</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2022-02-08</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>false</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="D2"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>F2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>F2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>F2</cim:IdentifiedObject.name>
+    </cim:Switch>
+     <cim:Switch rdf:ID="F3">
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>21.2</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>true</cim:Switch.retained>
+        <cim:Switch.switchOnCount>6</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2022-02-08</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>false</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="D3"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>F3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>F3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>F3</cim:IdentifiedObject.name>
+    </cim:Switch>
+    <!-- Terminals -->
+    <cim:Terminal rdf:ID="A1">
+        <cim:Terminal.ConductingEquipment rdf:resource="F1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="C1"/>
+        <cim:IdentifiedObject.aliasName>A1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>A1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>A1</cim:IdentifiedObject.name>
+    </cim:Terminal> 
+
+    <cim:Terminal rdf:ID="A2">
+        <cim:Terminal.ConductingEquipment rdf:resource="F2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="C2"/>
+        <cim:IdentifiedObject.aliasName>A2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>A2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>A2</cim:IdentifiedObject.name>
+    </cim:Terminal> 
+      <cim:Terminal rdf:ID="A3">
+        <cim:Terminal.ConductingEquipment rdf:resource="F3"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="C3"/>
+        <cim:IdentifiedObject.aliasName>A3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>A3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>A3</cim:IdentifiedObject.name>
+    </cim:Terminal> 
+    <!-- Measurements -->
+    <cim:Measurement rdf:ID="B1">
+        <cim:Measurement.PowerSystemResource rdf:resource="D1"/>
+        <cim:Measurement.Terminal rdf:resource="A1"/>
+        <cim:IdentifiedObject.aliasName>B1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>B1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>B1</cim:IdentifiedObject.name>
+    </cim:Measurement>
+        
+    <cim:Measurement rdf:ID="B2">
+        <cim:Measurement.PowerSystemResource rdf:resource="D2"/>
+        <cim:Measurement.Terminal rdf:resource="A2"/>
+        <cim:IdentifiedObject.aliasName>B2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>B2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>B2</cim:IdentifiedObject.name>
+    </cim:Measurement> 
+          
+    <cim:Measurement rdf:ID="B3">
+        <cim:Measurement.PowerSystemResource rdf:resource="D3"/>
+        <cim:Measurement.Terminal rdf:resource="A3"/>
+        <cim:IdentifiedObject.aliasName>B3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>B3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>B3</cim:IdentifiedObject.name>
+    </cim:Measurement>
+
+    <!-- ConnectivityNodes -->
+    <cim:ConnectivityNode rdf:ID="C1">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="D1"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="E1"/>
+        <cim:IdentifiedObject.aliasName>C1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>C1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>C1</cim:IdentifiedObject.name>
+    </cim:ConnectivityNode>
+        
+    <cim:ConnectivityNode rdf:ID="C2">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="D2"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="E2"/>
+        <cim:IdentifiedObject.aliasName>C2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>C2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>C2</cim:IdentifiedObject.name>
+    </cim:ConnectivityNode> 
+
+     <cim:ConnectivityNode rdf:ID="C3">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="D3"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="E3"/>
+        <cim:IdentifiedObject.aliasName>C3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>C3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>C3</cim:IdentifiedObject.name>
+    </cim:ConnectivityNode>
+
+
+</rdf:RDF>
